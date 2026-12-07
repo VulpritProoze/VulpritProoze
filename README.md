@@ -7,7 +7,6 @@
 - wrangling _ASP.NET Core_ and _Django_ into doing what i want *(they don't always listen)*
 - fullstack development — yes, i do both sides, no i don't sleep
 - technical collaboration, which is a fancy way of saying i talk to people *and* write code
-- currently surviving my internship @ **Alliance Software Inc.** 🏢
 
  
 ### 🛠️ tools
